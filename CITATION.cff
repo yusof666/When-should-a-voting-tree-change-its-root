@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this version of the research data if you use these measurements or scripts."
+type: dataset
+title: "Research data for When should a voting tree change its root? Communication costs of exact multiclass decisions with review"
+authors:
+  - family-names: Yang
+    given-names: Xiaotang
+  - family-names: Wang
+    given-names: Junsheng
+version: "1.0.0"
+date-released: 2026-12-26
+url: "https://github.com/yusof666/When-should-a-voting-tree-change-its-root"
+repository-code: "https://github.com/yusof666/When-should-a-voting-tree-change-its-root"
